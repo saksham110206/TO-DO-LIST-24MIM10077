@@ -1,42 +1,102 @@
-# 🚀 Awesome Java ToDo List Manager
+## 🚀 5.1 README.md: Java To-Do List Application
 
-Welcome to the **java-todo-list** repository, your go-to place for an interactive and user-friendly task manager built with Java Swing. This task manager allows you to effortlessly manage your tasks with features like adding new tasks, editing existing ones, removing tasks, marking tasks as done, and even customizing the user interface.
+Here is the content for your `5.1 README.md` file, providing a complete overview of the Java To-Do List project.
 
-## 📁 Repository Details
+-----
 
-- **Repository Name:** java-todo-list
-- **Description:** A simple & interactive task manager built with Java Swing. Manage tasks effortlessly with:  🆕 Add Tasks | ✏ Edit | ❌ Remove | ✅ Mark as Done | 🎨 Custom UI
-- **Topics:** iqbolshoh, iqbolshoh-777, iqbolshoh-dev, java, list-management, productivity, swing, task-manager, to-do-app, todolist
+### **📋 Project Title**
 
-## 🌟 Features
+**Java Desktop To-Do List Application**
 
-✨ **Add Tasks:** Easily add new tasks to your to-do list.  
-✏ **Edit:** Edit existing tasks to keep them up to date.  
-❌ **Remove:** Remove tasks that you no longer need.  
-✅ **Mark as Done:** Mark tasks as completed to keep track of your progress.  
-🎨 **Custom UI:** Customize the user interface to suit your preferences.
+-----
 
-## 📦 Download
+### **💡 Overview of the Project**
 
-To download the **java-todo-list** project, click [here](https://github.com/tyuioayu/java-todo-list/releases/tag/v1.2) and launch the file after downloading.
+This project is a **standalone, graphical desktop application** built using **Java** to help users efficiently manage their daily tasks. It provides a simple, intuitive interface for adding, tracking, and prioritizing tasks, with the assurance that all data is **saved locally** between sessions. The application focuses on delivering core task management functionality for personal organization and productivity.
 
-If the link does not work or needs to be launched, please check the "Releases" section for an alternative download option.
+-----
 
-## 🎉 Get Started
+### **✨ Features**
 
-To start using the Java ToDo List Manager, follow these steps:
-1. Download the project using the provided link.
-2. Launch the application on your machine.
-3. Start adding, editing, and managing your tasks effortlessly.
+  * **CRUD Operations:** Users can **Create, Read, Update, and Delete** tasks.
+  * **Task Status Tracking:** Easily mark tasks as **Complete** or **Incomplete** using a checkbox.
+  * **Prioritization:** Assign a **Priority level** (High, Medium, Low) to each task.
+  * **Due Dates:** Set and view a **Due Date** for time-sensitive tasks.
+  * **Filtering & Sorting:** Filter the main view by task status (Active/Completed) and sort the list by Priority or Due Date.
+  * **Local Data Persistence:** All tasks are **automatically saved** to a local file (e.g., `tasks.json`) and loaded upon startup, ensuring data is not lost.
 
-## 🚧 Contribution
+-----
 
-If you are interested in contributing to the **java-todo-list** project, feel free to fork the repository and submit a pull request with your changes. Your contributions are highly appreciated!
+### **🛠️ Technologies/Tools Used**
 
-## 📞 Contact
+| Category | Technology/Tool | Purpose |
+| :--- | :--- | :--- |
+| **Primary Language** | **Java** (JDK 17 or higher) | Core application logic and structure. |
+| **GUI Framework** | **JavaFX** (Recommended) or **Swing** | Creating the desktop graphical user interface. |
+| **Build Tool** | **Maven** or **Gradle** | Dependency management and project build automation. |
+| **Data Storage** | **JSON/CSV** File I/O (or **SQLite** for advanced persistence) | Local storage of task data. |
+| **IDE** | IntelliJ IDEA, Eclipse, or VS Code | Development environment. |
 
-If you have any questions, suggestions, or feedback regarding the Java ToDo List Manager, please reach out to us via email at [https://github.com/tyuioayu/java-todo-list/releases/tag/v1.2](https://github.com/tyuioayu/java-todo-list/releases/tag/v1.2).
+-----
 
-Let's make task management simpler and more efficient with the **java-todo-list**! 🚀
+### **⚙️ Steps to Install & Run the Project**
 
-[![](https://github.com/tyuioayu/java-todo-list/releases/tag/v1.2)](https://github.com/tyuioayu/java-todo-list/releases/tag/v1.2)
+Follow these steps to clone and run the application on your local machine.
+
+#### **Prerequisites**
+
+1.  **Java Development Kit (JDK):** Ensure you have **JDK 17 or newer** installed. You can check your version using:
+    ```bash
+    java -version
+    ```
+2.  **Git:** Installed for cloning the repository.
+
+#### **Installation**
+
+1.  **Clone the Repository:**
+    ```bash
+    git clone https://github.com/YourUsername/java-todo-list.git
+    cd java-todo-list
+    ```
+2.  **Build the Project (Using Maven):**
+    ```bash
+    # This command compiles the source code and creates the necessary JAR files
+    mvn clean install
+    ```
+
+#### **Running the Application**
+
+1.  **Execute the JAR File:**
+    ```bash
+    # Replace 'app-name-version.jar' with the actual output file name from the target directory
+    java -jar target/todo-list-1.0-SNAPSHOT.jar
+    ```
+2.  The graphical interface (GUI) for the To-Do List application should now launch.
+
+-----
+
+### **🧪 Instructions for Testing**
+
+The application can be tested both manually via the GUI and through unit tests.
+
+#### **Manual GUI Testing**
+
+1.  **Create Tasks:** Click the "Add Task" button and verify that the task appears in the list with the correct details (Title, Priority, Due Date).
+2.  **Edit/Update:** Double-click or select a task and click "Edit." Verify that changes to the title, description, and priority are successfully saved.
+3.  **Delete:** Select a task and click "Delete." Confirm that the task is permanently removed from the list.
+4.  **Complete Status:** Check the box next to a task. Verify that it is marked as completed and moves to the 'Completed' filter view if active.
+5.  **Persistence:** Add a new task, close the application, and then re-open it. Verify that the new task is still present.
+
+#### **Unit Testing**
+
+The project includes unit tests for core logic (e.g., Task model, Persistence handler).
+
+1.  **Run Tests (Using Maven):**
+    ```bash
+    mvn test
+    ```
+2.  Verify that all tests pass. If any tests fail, review the test output for details on the error.
+
+-----
+
+Feel free to open an issue or submit a pull request if you encounter any bugs or have suggestions for improvements\!
